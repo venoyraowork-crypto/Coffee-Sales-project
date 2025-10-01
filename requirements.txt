@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+sqlalchemy
+prophet
+pmdarima
+statsmodels
+scikit-learn
+joblib
+streamlit
+statsmodels
+tensorflow>=2.10
